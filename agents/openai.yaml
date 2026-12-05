@@ -1,0 +1,4 @@
+interface:
+  display_name: "云服务器节点部署"
+  short_description: "部署 GCP 和 Lightsail 节点并验证连接"
+  default_prompt: "使用 $gcp-vpn-node 部署云服务器节点并验证实际连接。"
